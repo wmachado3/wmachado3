@@ -44,5 +44,3 @@ Sou **Database Reliability Engineer (DBRE)**. Cuido de bancos de dados em produ�
 ### Como eu trabalho
 
 > Produção tem zero impacto. Tudo é testado antes, cada passo tem rollback, e tudo fica documentado.
-
-Também uso agentes de IA (Claude e Codex) com regras de segurança próprias. Eles leem e validam. A mudança em produção é sempre minha.
