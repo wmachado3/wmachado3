@@ -2,7 +2,7 @@
 
 Sou **Database Reliability Engineer (DBRE)**. Cuido de bancos de dados em produção com foco em disponibilidade, segurança e mudança sem impacto.
 
-- 🐘 Migração de PostgreSQL legado para cluster HA (Patroni), com dump/restore ou replicação lógica sem parar o cliente
+- 🐘 Migração de PostgreSQL legado para cluster HA (Patroni)
 - 🔄 Pipelines CDC: Oracle e PostgreSQL → Kafka Connect (Debezium) → ClickHouse
 - 🔍 Tuning de Oracle 19c e PostgreSQL: planos de execução, AWR/ASH, índices, locks, VACUUM e bloat
 - 🛡️ Produção é só leitura: toda mudança é testada no Docker, depois no QA, e segue runbook com GMUD
